@@ -1,4 +1,4 @@
-def trees(trees, height):
+""" def trees(trees, height):
     incmax = 1
     countone = 1
     decmax = 1
@@ -17,7 +17,4 @@ def trees(trees, height):
     print(incmax)
     print(decmax)
 trees(4, [1, 3, 4 ,2])
-trees(10, [2, 1, 4, 6, 8, 2, 9, 5, 2, 3])
-
-import pygame
-
+trees(10, [2, 1, 4, 6, 8, 2, 9, 5, 2, 3]) """
