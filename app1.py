@@ -32,6 +32,7 @@ texttwo = pygame.font.SysFont(None, 24)
 textsurfacetwo = texttwo.render("2: Supertwister", True, (255, 255, 255))
 textthree = pygame.font.SysFont(None, 24)
 textsurfacethree = textthree.render("3: April Showers", True, (255, 255, 255))
+pygame.display.flip
 
 screen.blit(textsurfaceone, (625, 10))
 screen.blit(textsurfacetwo, (625, 30))
