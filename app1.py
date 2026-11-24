@@ -1,14 +1,14 @@
-# important things
-# K_RIGHT               right arrow
-# K_LEFT                left arrow
-# K_1                   1
-# K_2                   2
-# K_3                   3 
-# for keypresses use KEYDOWN and pygame.key.get_pressed()
+#important things
+#K_RIGHT               right arrow
+#K_LEFT                left arrow
+#K_1                   1
+#K_2                   2
+#K_3                   3 
+#for keypresses use KEYDOWN and pygame.key.get_pressed()
 
 import pygame
-import sys
 
+#caption
 screen = pygame.display.set_mode((800, 600))
 pygame.display.set_caption("mp3 player project (hit 1, 2, 3, left, or right to start)")
 i = pygame.image.load("logo.png")
@@ -21,11 +21,13 @@ imageone = pygame.transform.scale(imageone, (250, 250))
 imagetwo = pygame.transform.scale(imagetwo, (250, 250))
 imagethree = pygame.transform.scale(imagethree, (250, 250))
 
+#activates the imported systems
 pygame.mixer.init()
 pygame.font.init()
 
 count = 1
 
+#text etc etc
 textone = pygame.font.SysFont(None, 24)
 textsurfaceone = textone.render("1: I Talk to the Wind", True, (255, 255, 255))
 texttwo = pygame.font.SysFont(None, 24)
